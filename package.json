@@ -1,0 +1,18 @@
+{
+  "name": "monthly-expenses",
+  "version": "1.0.0",
+  "description": "Monthly Expenses Tracker",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "expenses",
+    "tracker"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
